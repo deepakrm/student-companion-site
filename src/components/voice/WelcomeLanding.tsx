@@ -3,7 +3,7 @@
 import { useVoiceSessionStore } from '@/lib/stores/voice-session-store';
 import { ArrowRight } from 'lucide-react';
 
-const agentName = process.env.NEXT_PUBLIC_AGENT_NAME || 'AI Assistant';
+const agentName = process.env.NEXT_PUBLIC_AGENT_NAME || 'CSU Student Concierge';
 
 export function WelcomeLanding() {
   const connect = useVoiceSessionStore((s) => s.connect);
@@ -29,7 +29,7 @@ export function WelcomeLanding() {
             style={{ animationDelay: '0.1s' }}
           >
             <span className="inline-block rounded-full bg-white/10 px-4 py-1.5 text-xs font-data tracking-[0.15em] text-white/80 uppercase backdrop-blur-sm border border-white/10">
-              {agentName} &middot; AI POWERED
+              California State University &middot; Student Services
             </span>
           </div>
 
@@ -38,9 +38,9 @@ export function WelcomeLanding() {
             className="animate-slide-in-left font-hero text-5xl sm:text-6xl md:text-7xl lg:text-8xl leading-[0.95] tracking-tight text-white"
             style={{ animationDelay: '0.25s' }}
           >
-            Your AI{' '}
-            <span className="text-[#00e5ff]">
-              Assistant
+            Your CSU{' '}
+            <span className="text-[#c8a951]">
+              Concierge
             </span>
           </h1>
 
@@ -49,7 +49,7 @@ export function WelcomeLanding() {
             className="animate-slide-in-left text-base sm:text-lg md:text-xl text-white/60 max-w-lg"
             style={{ animationDelay: '0.4s' }}
           >
-            Always available &middot; Instant answers &middot; Personalized help
+            Course registration &middot; Financial aid &middot; Campus resources &middot; Student support
           </p>
 
           {/* START CONVERSATION button */}
@@ -71,8 +71,8 @@ export function WelcomeLanding() {
 
       {/* Footer */}
       <footer className="flex items-center justify-between text-[10px] sm:text-xs font-data text-white/40 uppercase tracking-widest">
-        <span>POWERED BY MOBEUS</span>
-        <span>VOICE AI PLATFORM</span>
+        <span>CALIFORNIA STATE UNIVERSITY</span>
+        <span>STUDENT CONCIERGE</span>
       </footer>
     </div>
   );

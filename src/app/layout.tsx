@@ -6,11 +6,11 @@ import { SceneLayout } from '@/components/voice/SceneLayout';
 import { ControlBar } from '@/components/voice/ControlBar';
 import { ChatPanel } from '@/components/voice/ChatPanel';
 
-const agentName = process.env.NEXT_PUBLIC_AGENT_NAME || 'AI Assistant';
+const agentName = process.env.NEXT_PUBLIC_AGENT_NAME || 'CSU Student Concierge';
 
 export const metadata: Metadata = {
   title: agentName,
-  description: `Talk to ${agentName} - powered by Mobeus`,
+  description: 'Your AI-powered student concierge for California State University — get instant help with courses, financial aid, campus resources, and more.',
 };
 
 export default function RootLayout({

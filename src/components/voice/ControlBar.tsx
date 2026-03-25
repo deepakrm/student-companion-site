@@ -128,9 +128,9 @@ export function ControlBar() {
       <div
         className={`w-8 h-8 sm:w-10 sm:h-10 rounded-full overflow-hidden border-2 transition-all cursor-pointer ${
           isConnecting
-            ? 'border-[rgba(45,64,89,0.6)] bg-[rgba(45,64,89,0.1)] animate-pulse'
+            ? 'border-[rgba(200,169,81,0.6)] bg-[rgba(200,169,81,0.1)] animate-pulse'
             : isConnected
-              ? 'border-[rgba(45,64,89,0.8)] shadow-lg'
+              ? 'border-[rgba(200,169,81,0.8)] shadow-lg'
               : 'border-white/30 shadow-lg'
         }`}
         onClick={isIdle ? handleConnect : undefined}

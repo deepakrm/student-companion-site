@@ -196,7 +196,7 @@ export function ChatPanel() {
               }
             }}
             onFocus={resetSleep}
-            placeholder="Type a message..."
+            placeholder="Ask about courses, financial aid, deadlines..."
             className="flex-1 min-w-0 bg-transparent text-white text-sm placeholder:text-white/30 focus:outline-none font-voice"
             disabled={!isConnected}
           />

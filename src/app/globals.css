@@ -36,7 +36,7 @@
   --card-foreground: oklch(0.93 0 0);
   --popover: oklch(0.17 0.01 256);
   --popover-foreground: oklch(0.93 0 0);
-  --primary: oklch(0.85 0.15 195);
+  --primary: oklch(0.75 0.1 80);
   --primary-foreground: oklch(0.145 0.01 256);
   --secondary: oklch(0.22 0.01 256);
   --secondary-foreground: oklch(0.93 0 0);
@@ -47,12 +47,12 @@
   --destructive: oklch(0.577 0.245 27.325);
   --border: oklch(0.3 0.01 256);
   --input: oklch(0.3 0.01 256);
-  --ring: oklch(0.75 0.15 195);
+  --ring: oklch(0.75 0.1 80);
   --radius: 0.625rem;
 
   /* ── Color Palette ── */
   --color-midnight: #0a0e14;
-  --amber: #00e5ff;
+  --amber: #c8a951; /* CSU Gold */
 
   /* ── Scene Card Theme — Dark ── */
   --theme-chart-line: rgba(255, 255, 255, 0.92);
@@ -181,7 +181,7 @@ body {
 .btn-action {
   display: inline-flex; align-items: center; justify-content: center;
   padding: 0.75rem 2rem;
-  background: #00e5ff;
+  background: #c8a951;
   color: #0a0e14;
   font-family: var(--font-data);
   font-size: 0.875rem; font-weight: 700;
@@ -189,23 +189,23 @@ body {
   transition: all 0.3s ease;
   cursor: pointer;
 }
-.btn-action:hover { transform: translateY(-1px); background: #33ebff; }
+.btn-action:hover { transform: translateY(-1px); background: #d4b870; }
 
 .start-button {
-  background: #00e5ff; color: #0a0e14;
+  background: #c8a951; color: #0a0e14;
   font-family: var(--font-data);
   font-size: 0.875rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em;
   padding: 0.75rem 1.5rem;
   border: none; cursor: pointer;
   transition: all 0.3s ease;
 }
-.start-button:hover { transform: translateY(-1px); background: #33ebff; }
+.start-button:hover { transform: translateY(-1px); background: #d4b870; }
 
 /* ── Connecting Pulse (ripple effect while connecting) ── */
 @keyframes connecting-pulse {
-  0% { box-shadow: 0 0 0 0 rgba(0, 229, 255, 0.4); }
-  70% { box-shadow: 0 0 0 12px rgba(0, 229, 255, 0); }
-  100% { box-shadow: 0 0 0 0 rgba(0, 229, 255, 0); }
+  0% { box-shadow: 0 0 0 0 rgba(200, 169, 81, 0.4); }
+  70% { box-shadow: 0 0 0 12px rgba(200, 169, 81, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(200, 169, 81, 0); }
 }
 .connecting-pulse {
   animation: connecting-pulse 1.5s ease-in-out infinite;
